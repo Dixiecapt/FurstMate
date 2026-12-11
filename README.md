@@ -1,8 +1,8 @@
 <img src="icon.png" width="256" alt="FurstMate: the old dog asleep, the pup, the cat and the booby with a fish">
 
-**Download the beta:** [FurstMate 0.9.6 (beta 1)](https://github.com/Dixiecapt/FurstMate/releases/tag/v0.9.6-beta1). Take `FurstMate-0.9.6.zip` to install by hand, or `FurstMate-0.9.6-thunderstore.zip` for a mod manager.
+**Download the beta:** [FurstMate 0.9.7 (beta)](https://github.com/Dixiecapt/FurstMate/releases/latest). Take `FurstMate-0.9.7.zip` to install by hand, or `FurstMate-0.9.7-thunderstore.zip` for a mod manager.
 
-# FurstMate 0.9.6 (beta)
+# FurstMate 0.9.7 (beta)
 
 Three ship's animals for Sailwind: a dog you buy, a tavern cat you win with
 food, and a wild booby who finds you at sea. Each one lives aboard your
@@ -101,6 +101,8 @@ coat colours, how fast bellies empty, how loud each pet is and how far each
 sound carries, the bird's chances and waters, and more. Each has a note in
 the F1 menu, and the manual lists them all with their defaults. The
 *Testing* section has switches to give, starve, tame or summon a pet at once.
+It also has **Verbose log**, off by default: FurstMate then writes only its
+start-up line, warnings and errors to your log.
 
 ## Works with
 
@@ -130,7 +132,9 @@ says. Each report helps most with:
 
 1. what you were doing, which ship, and where on her you stood;
 2. the file `BepInEx\LogOutput.log`, from the same game session, before you
-   start the game again (it is replaced each time the game starts).
+   start the game again (it is replaced each time the game starts). Turn on
+   F1 *Testing* > **Verbose log** for that session, so the log holds what
+   the pets were doing.
 
 Pressing **Here** (Alt+H) fetches the dog or the cat out of almost any
 trouble.
@@ -157,6 +161,11 @@ trouble.
 
 ## Version history
 
+- **0.9.7 (beta):** a quiet log. New F1 *Testing* switch **Verbose log**,
+  off by default: the deck maps and everyday notes stay out of your log
+  unless you turn it on. *Log ship launches* is now off by default for new
+  installs; if you had FurstMate before, switch it off in F1 yourself.
+  Nothing else changed.
 - **0.9.6 (beta 1):** the first public build. The dog, the cat and the
   booby, with their deck maps, stairs and hatches; pets at home; Pet for
   the dog and the cat; Stay that grows with the dog's age; pets used to
