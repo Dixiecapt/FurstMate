@@ -1,8 +1,8 @@
 <img src="icon.png" width="256" alt="FurstMate: the old dog asleep, the pup, the cat and the booby with a fish">
 
-**Download the beta:** [FurstMate 0.9.7 (beta)](https://github.com/Dixiecapt/FurstMate/releases/latest). Take `FurstMate-0.9.7.zip` to install by hand, or `FurstMate-0.9.7-thunderstore.zip` for a mod manager.
+**Download the beta:** [FurstMate 0.9.8 (beta)](https://github.com/Dixiecapt/FurstMate/releases/latest). Take `FurstMate-0.9.8.zip` to install by hand, or `FurstMate-0.9.8-thunderstore.zip` for a mod manager.
 
-# FurstMate 0.9.7 (beta)
+# FurstMate 0.9.8 (beta)
 
 Three ship's animals for Sailwind: a dog you buy, a tavern cat you win with
 food, and a wild booby who finds you at sea. Each one lives aboard your
@@ -81,8 +81,8 @@ mod. It covers every behaviour, every note and every setting.
   starts them again).
 - **Her jobs:** she senses land within 75 sea miles and calls from the bow;
   in fog or heavy rain with land hidden ahead she hangs over the bow and
-  cries; in calm weather she dives and drops a real raw fish on your deck
-  now and then.
+  cries; once in a while, under way in calm weather, she dives
+  and drops a real raw fish on your deck (about one every three game days).
 - **Perches:** mast tops, yard ends, the bowsprit, and the rails by you.
 - She feeds herself by diving under way, and comes to whichever ship of
   yours you stand on.
@@ -96,8 +96,11 @@ back to sea. The bird stays with her ship.
 
 ## F1 settings
 
+The F1 menu comes from the **Mod Configuration Manager** mod: install it to
+reach these settings in the game.
+
 Every number in this README is a setting: prices, sizes, the dog's name and
-coat colours, how fast bellies empty, how loud each pet is and how far each
+coat colours, the cat's colours, how fast bellies empty, how loud each pet is and how far each
 sound carries, the bird's chances and waters, and more. Each has a note in
 the F1 menu, and the manual lists them all with their defaults. The
 *Testing* section has switches to give, starve, tame or summon a pet at once.
@@ -161,6 +164,13 @@ trouble.
 
 ## Version history
 
+- **0.9.8 (beta):** change the cat's colours in F1 (coat, spots, nose and
+  mouth, ears, eyes), and she has a repainted face without the thin black
+  lines. The bird brings far fewer fish: about one every three game days
+  under way, by the game's clock, with a new F1 setting (the old one in
+  minutes is no longer used). Items near a pet no longer stay highlighted.
+  The pets are quiet while you sleep, and the cat meows hello at most
+  every 10 minutes (F1).
 - **0.9.7 (beta):** a quiet log. New F1 *Testing* switch **Verbose log**,
   off by default: the deck maps and everyday notes stay out of your log
   unless you turn it on. *Log ship launches* is now off by default for new
