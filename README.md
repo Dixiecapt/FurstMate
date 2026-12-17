@@ -1,8 +1,8 @@
 <img src="icon.png" width="256" alt="FurstMate: the old dog asleep, the pup, the cat and the booby with a fish">
 
-**Download the beta:** [FurstMate 0.9.8 (beta)](https://github.com/Dixiecapt/FurstMate/releases/latest). Take `FurstMate-0.9.8.zip` to install by hand, or `FurstMate-0.9.8-thunderstore.zip` for a mod manager.
+**Download the beta:** [FurstMate 0.9.9 (beta)](https://github.com/Dixiecapt/FurstMate/releases/latest). Take `FurstMate-0.9.9.zip` to install by hand, or `FurstMate-0.9.9-thunderstore.zip` for a mod manager.
 
-# FurstMate 0.9.8 (beta)
+# FurstMate 0.9.9 (beta)
 
 Three ship's animals for Sailwind: a dog you buy, a tavern cat you win with
 food, and a wild booby who finds you at sea. Each one lives aboard your
@@ -164,6 +164,10 @@ trouble.
 
 ## Version history
 
+- **0.9.9 (beta):** fixes pets that could not be clicked in some saves (a
+  save full of crates could put their click boxes where the game's pointer
+  never looks; they now mend themselves within seconds). The F1 colour
+  settings say how to type a colour code: paste a whole code with the #.
 - **0.9.8 (beta):** change the cat's colours in F1 (coat, spots, nose and
   mouth, ears, eyes), and she has a repainted face without the thin black
   lines. The bird brings far fewer fish: about one every three game days
